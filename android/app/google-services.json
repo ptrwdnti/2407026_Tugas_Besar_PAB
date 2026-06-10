@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "601786723187",
+    "project_id": "tugasbesar-project",
+    "storage_bucket": "tugasbesar-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:601786723187:android:4b671567a0373fc8797306",
+        "android_client_info": {
+          "package_name": "com.example.tugas_besar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "601786723187-g6smfpo98bt96dpscctlraq4rbjpf0qf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB85bTwGogiu2ZXGws4FiATTrEbbZdagFY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "601786723187-g6smfpo98bt96dpscctlraq4rbjpf0qf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:601786723187:android:c8b1725b92dbfc3a797306",
+        "android_client_info": {
+          "package_name": "com.exampple.tugas_besar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "601786723187-8pplt2olfhkbghup1s1lmre71r4nlnbn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.exampple.tugas_besar",
+            "certificate_hash": "10bd1a1ae40c161d2c3cadae52e977cdc81d496f"
+          }
+        },
+        {
+          "client_id": "601786723187-g6smfpo98bt96dpscctlraq4rbjpf0qf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB85bTwGogiu2ZXGws4FiATTrEbbZdagFY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "601786723187-g6smfpo98bt96dpscctlraq4rbjpf0qf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
